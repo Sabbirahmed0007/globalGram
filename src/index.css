@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+/* 
+a.active{
+    color:aqua;
+    outline: 1px aqua solid;
+    padding: 4px 8px;
+    border-radius: 8px;
+} */
