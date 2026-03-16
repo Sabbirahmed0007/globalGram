@@ -1,12 +1,14 @@
 import React from 'react';
+import { Link } from 'react-router';
 
 const Post = ({post}) => {
     const {id, title, body, tags, reactions, views } = post;
 
     return (
-        <div className="max-w-md p-6  shadow-lg rounded-xl border mx-auto">
+        <Link to={`/user/${id}`}>
+        <div className="max-w-md p-6  shadow-lg rounded-xl border mx-auto h-64">
 
-            <h2 className="text-xl font-bold mb-2">{title}</h2>
+            <h2 className="text-lg font-bold mb-2">{title}</h2>
 
             <p className="text-gray-600 mb-4">
                 {body.slice(0, 120)}...
@@ -32,6 +34,7 @@ const Post = ({post}) => {
             </div>
 
         </div>
+        </Link>
     );
 };
 

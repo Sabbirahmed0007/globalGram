@@ -39,11 +39,12 @@ const routes = createBrowserRouter([
                 element:<Posts></Posts>
             },
             {
-                path: '/users/:id',
+                path: '/user/:id',
                 loader: async({ params }) => {
                     const res = await axios.get(`https://dummyjson.com/users/${params.id}`)
+                    console.log(res.data);
                     
-                    return res.data.users
+                    return res.data
                 },
                 element:<UserPost></UserPost>
             },

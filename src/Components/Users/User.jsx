@@ -1,24 +1,18 @@
 import React from 'react';
+import { useLoaderData } from 'react-router';
 
-const User = ({ user }) => {
-    const {
-        firstName,
-        lastName,
-        username,
-        age,
-        gender,
-        email,
-        phone,
-        image,
-        university,
-        bloodGroup,
-        role,
-        address,
-        company
-    } = user;
+const User = ({user})=> {
+
+    
+
+     
+    
+
+    
+    const { firstName, lastName, username, age, gender, email, phone, image, university, bloodGroup, role, address, company}= user;
 
     return (
-        <div className="max-w-md w-96 mx-auto bg-slate-300 shadow-xl rounded-2xl p-6 border hover:shadow-2xl transition">
+        <div className="max-w-md w-96 mx-auto bg-slate-300 shadow-xl rounded-2xl p-6 border hover:shadow-2xl transition my-10">
 
             {/* Profile */}
             <div className="flex items-center gap-4 mb-4">
